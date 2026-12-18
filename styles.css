@@ -768,7 +768,7 @@ a:hover {
 
 .contact-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
   gap: 20px 32px;
 }
 
@@ -786,6 +786,10 @@ a:hover {
   font-size: 0.95rem;
   color: var(--ink-secondary);
   line-height: 1.65;
+}
+
+.contact-block p.contact-address {
+  font-size: 0.85rem;
 }
 
 .copy-email-btn {
